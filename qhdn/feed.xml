@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>Qué hay de nuevo</title>
+    <link>https://aprendesobrelamarcha.github.io/asm-medios/qhdn/</link>
+    <atom:link href="https://aprendesobrelamarcha.github.io/asm-medios/qhdn/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>es-ES</language>
+    <description><![CDATA[¿Qué hay de nuevo? Te contamos lo que está pasando, con datos, claridad y buen rollo! 🆕 ☀️☕️
+Voces generadas con IA.]]></description>
+    <itunes:summary><![CDATA[¿Qué hay de nuevo? Te contamos lo que está pasando, con datos, claridad y buen rollo! 🆕 ☀️☕️
+Voces generadas con IA.]]></itunes:summary>
+    <itunes:author>Qué hay de nuevo</itunes:author>
+    <itunes:owner><itunes:name>Qué hay de nuevo</itunes:name><itunes:email>quehaydenuevo.noticias@gmail.com</itunes:email></itunes:owner>
+    <itunes:image href="https://aprendesobrelamarcha.github.io/asm-medios/qhdn/portada.jpg"/>
+    <image><url>https://aprendesobrelamarcha.github.io/asm-medios/qhdn/portada.jpg</url><title>Qué hay de nuevo</title><link>https://aprendesobrelamarcha.github.io/asm-medios/qhdn/</link></image>
+    <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <copyright>© 2026 Qué hay de nuevo</copyright>
+
+  </channel>
+</rss>
