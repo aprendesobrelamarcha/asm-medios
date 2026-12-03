@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "titulo": "Qué hay de nuevo · Tráiler",
+    "descripcion": "Las noticias del día en cinco minutos, con datos, claridad y buen rollo. Y al final, la curiosidad del día. Empezamos muy pronto.\nVoces generadas con IA.",
+    "archivo": "qhdn-trailer.mp3",
+    "fecha": "2026-12-03T11:30:00+01:00",
+    "duracion_s": 15,
+    "tipo": "trailer",
+    "guid": "252af987-770d-4707-9dea-256ba0a52118"
+  }
+]

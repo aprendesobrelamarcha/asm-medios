@@ -17,6 +17,16 @@ Voces generadas con IA.]]></itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <copyright>© 2026 Qué hay de nuevo</copyright>
-
+    <item>
+      <title>Qué hay de nuevo · Tráiler</title>
+      <description><![CDATA[Las noticias del día en cinco minutos, con datos, claridad y buen rollo. Y al final, la curiosidad del día. Empezamos muy pronto.
+Voces generadas con IA.]]></description>
+      <enclosure url="https://aprendesobrelamarcha.github.io/asm-medios/qhdn/episodios/qhdn-trailer.mp3" length="248311" type="audio/mpeg"/>
+      <guid isPermaLink="false">252af987-770d-4707-9dea-256ba0a52118</guid>
+      <pubDate>Thu, 03 Dec 2026 11:30:00 +0100</pubDate>
+      <itunes:duration>00:00:15</itunes:duration>
+      <itunes:episodeType>trailer</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
