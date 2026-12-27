@@ -1,0 +1,34 @@
+# Visitas de los dos últimos vídeos de «Qué hay de nuevo» en cada red, para el widget del iPhone.
+# Va aquí porque en un repositorio público los minutos de GitHub Actions son gratis.
+# Solo lee las redes. Escribe visitas.json en la rama «visitas» (no toca main, el feed ni GitHub Pages).
+name: visitas
+on:
+  schedule: [{cron: "3,13,23,33,43,53 5-20 * * *"}]   # de 6:00 a 22:00 en Madrid (7:00 a 23:00 en verano)
+  workflow_dispatch: {}
+permissions: {contents: write}
+concurrency: {group: visitas, cancel-in-progress: false}
+jobs:
+  visitas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: visitas}
+      - name: Última lectura guardada
+        run: git fetch -q --depth 1 origin visitas && git show FETCH_HEAD:visitas.json > anterior.json || echo '{}' > anterior.json
+      - name: Leer las redes
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+        run: python3 visitas/leer.py anterior.json nuevo.json
+      - name: Guardar en la rama «visitas»
+        run: |
+          [ -f nuevo.json ] || { echo "Nada nuevo que guardar"; exit 0; }
+          mkdir salida && cp nuevo.json salida/visitas.json && cd salida
+          git init -q -b visitas && git config user.name "visitas" && git config user.email "actions@github.com"
+          git add visitas.json && git commit -q -m "Visitas"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" visitas
