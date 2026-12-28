@@ -11,6 +11,12 @@
      "leido": "2026-12-28T14:59:13Z",
      "fuente": "buffer"
     },
+    "tiktok": {
+     "visitas": 249,
+     "url": "https://www.tiktok.com/@quehaydenuevo_noticias/video/7724292829303950631",
+     "leido": "2026-12-28T15:35:00Z",
+     "fuente": "web"
+    },
     "youtube": {
      "visitas": 1200,
      "url": "https://www.youtube.com/shorts/f982eT_vCLM",
@@ -28,6 +34,12 @@
      "url": "https://www.instagram.com/reel/Dhe-GmCnG2-/",
      "leido": "2026-12-28T14:59:13Z",
      "fuente": "buffer"
+    },
+    "tiktok": {
+     "visitas": 236,
+     "url": "https://www.tiktok.com/@quehaydenuevo_noticias/video/7724253892497689895",
+     "leido": "2026-12-28T15:35:00Z",
+     "fuente": "web"
     },
     "youtube": {
      "visitas": 163,
@@ -67,20 +79,32 @@
   ],
   "tiktok": [
    {
-    "titulo": "Nacen grises, se vuelven rosas por lo que comen y, cuando crían, pueden quedarse casi blancos.",
-    "publicado": "2026-12-27T10:03:18Z",
-    "visitas": 290,
-    "url": "https://www.tiktok.com/@quehaydenuevo_noticias/video/7723921639741623591",
-    "leido": "2026-12-27T16:29:18Z",
-    "fuente": "buffer"
+    "titulo": "Fue una broma de la BBC, el 1 de abril de 1957.",
+    "publicado": "2026-12-28T10:03:00Z",
+    "visitas": 249,
+    "url": "https://www.tiktok.com/@quehaydenuevo_noticias/video/7724292829303950631",
+    "leido": "2026-12-28T15:35:00Z",
+    "fuente": "web"
    },
    {
-    "titulo": "¿Vas a salir hoy sin abrigo?",
-    "publicado": "2026-12-27T08:02:42Z",
-    "visitas": 262,
-    "url": "https://www.tiktok.com/@quehaydenuevo_noticias/video/7723890672603860257",
-    "leido": "2026-12-27T16:29:18Z",
-    "fuente": "buffer"
+    "titulo": "¿Tienes el termómetro a mano?",
+    "publicado": "2026-12-28T07:32:50Z",
+    "visitas": 236,
+    "url": "https://www.tiktok.com/@quehaydenuevo_noticias/video/7724253892497689895",
+    "leido": "2026-12-28T15:35:00Z",
+    "fuente": "web"
+   },
+   {
+    "titulo": "Nacen grises, se vuelven rosas por lo que comen y, cuando crían, pueden quedarse casi blancos.",
+    "publicado": "2026-12-27T10:03:18Z",
+    "visitas": 693,
+    "url": "https://www.tiktok.com/@quehaydenuevo_noticias/video/7723921639741623591",
+    "leido": "2026-12-28T15:35:00Z",
+    "fuente": "web",
+    "antes": {
+     "visitas": 290,
+     "leido": "2026-12-27T16:29:18Z"
+    }
    }
   ],
   "youtube": [
