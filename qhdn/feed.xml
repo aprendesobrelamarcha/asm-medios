@@ -16,7 +16,26 @@ Voces generadas con IA.]]></itunes:summary>
     <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <copyright>© 2026 Qué hay de nuevo</copyright>
+    <copyright>© 2027 Qué hay de nuevo</copyright>
+    <item>
+      <title>Borrasca Eric: aviso naranja por viento · 2 de enero</title>
+      <description><![CDATA[Hoy, en cinco minutos:
+• Borrasca Eric: aviso naranja por viento en zonas de Valencia, Alicante, Castellón, Tarragona y Almería, con rachas de 90 km/h y hasta 100 en puntos de Castellón y Tarragona. También lluvia en el interior de A Coruña y Pontevedra y mal mar. Es una previsión: mira el último aviso de la AEMET.
+• Estados Unidos vuelve a atacar Irán, y la televisión estatal iraní dice que sus fuerzas armadas ya responden. La situación se mueve deprisa y puede haber novedades.
+• Cuba reconoce que fabricaba drones en una de las instalaciones que bombardeó Estados Unidos, y sostiene que eran para defenderse.
+• Festivos de 2027: nueve comunes a toda España y cuatro fines de semana largos.
+Y la curiosidad del día: que el bostezo se pega, incluso a algunos perros.
+
+Fuentes: AEMET, El Folio, El Español, Valencia Noticias, La Voz del Sur y La Moncloa (borrasca Eric); The War Zone, Excélsior (Reuters), Thursday Times, El Espectador (AFP), IntelliNews, Clash Report, La Patilla, Wikipedia y Yahoo (Irán); Público (EFE), WSAU (Reuters), Diario Libre (AFP) y Aristegui Noticias (Cuba); BOE, Infobae y Galiciapress (festivos); Joly-Mascheroni y otros (2008), National Geographic, Harr y otros (2009) y Romero y otros (2013) (bostezo).
+
+Voces generadas con IA.]]></description>
+      <enclosure url="https://aprendesobrelamarcha.github.io/asm-medios/qhdn/episodios/qhdn-20270102.mp3" length="5699441" type="audio/mpeg"/>
+      <guid isPermaLink="false">c569f7d6-98de-4d89-9177-8945e4690d33</guid>
+      <pubDate>Sat, 02 Jan 2027 06:00:00 +0100</pubDate>
+      <itunes:duration>00:04:45</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Suben el sueldo mínimo y las pensiones · 31 de diciembre</title>
       <description><![CDATA[Hoy, en cinco minutos:
